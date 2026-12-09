@@ -1,6 +1,6 @@
-
-streamlit
-pandas
-numpy
-reportlab
-python-docx
+streamlit>=1.40.0,<2.0.0
+pandas>=2.1.0
+plotly>=5.20.0
+bcrypt>=4.1.2
+cloudinary>=1.40.0
+turso-serverless==0.1.0
